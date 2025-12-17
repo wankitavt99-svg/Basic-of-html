@@ -1,0 +1,11 @@
+<!Doctype html> <!-- Specifies this is an html 5 document -->
+<html> <!-- Root of an HTML page-->
+<head> <!-- Contains page metadata. -->
+<title>Harry's Website</title> <!-- Contains title -->
+</head>
+<body> <!-- The main body of the page (rendered by the browser) -->
+<h1> <!-- This is a heading <h1> - heading tag -->
+<p> My paragraph </p> <!-- Paragraph tag -->
+  
+</body> <!-- Closing body tag. -->
+</html>
